@@ -58,9 +58,7 @@ export default function Home() {
         </p>
 
         <div className="counter">
-          <span className="counter-label">
-            Conteúdos publicados no TabNews
-          </span>
+          <span className="counter-label">Conteúdos publicados no TabNews</span>
           <Suspense fallback={<CounterValue value="—" />}>
             <TotalContents />
           </Suspense>
