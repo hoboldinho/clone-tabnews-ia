@@ -40,4 +40,6 @@ npm start                # servir o build
 - Conteúdo e textos em **português do Brasil**; o documento HTML usa `lang="pt-BR"`.
 - A lista da página inicial deve permanecer centralizada, com fonte grande e em maiúsculo.
 - Evitar `"use client"` enquanto não houver interatividade.
-- Commits em português, na branch `main`.
+- Criar uma branch curta a partir da `main` para **cada nova alteração**, usando prefixos como `feat/`, `fix/` e `chore/`.
+- Integrar alterações via pull request; não commitar diretamente na `main`.
+- Commits em português.
